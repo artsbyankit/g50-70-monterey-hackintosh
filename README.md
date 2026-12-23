@@ -5,6 +5,8 @@
 > **OpenCore:** 1.0.8 (RELEASE / DEBUG)
 > **SMBIOS:** MacBookPro11,4
 
+![macOS Monterey running on the Lenovo G50-70](images/desktop.webp)
+
 > **New to hackintoshing?** Read **[HOW-TO-INSTALL.md](HOW-TO-INSTALL.md)**. It explains every step in plain language.
 
 ## Download
@@ -59,6 +61,8 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | Wi-Fi | ❌ No macOS driver for the Realtek card |
 | Bluetooth | ❌ Not expected to work |
 | Sleep, brightness, HDMI, headphone jack, card reader, battery | Not tested |
+
+<img src="images/about-this-mac.png" alt="About This Mac: macOS Monterey 12.7.6, dual-core Core i3, 12 GB memory, Intel HD Graphics 4400 1536 MB" width="600">
 
 **If you have this laptop,** please open an [issue](../../issues) and say whether the built-in keyboard and Ethernet port work for you.
 
