@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>SR9700Ethernet</string>
+	<key>CFBundleIdentifier</key><string>org.g5070.driver.SR9700Ethernet</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>SR9700Ethernet</string>
+	<key>CFBundlePackageType</key><string>KEXT</string>
+	<key>CFBundleShortVersionString</key><string>0.1.0</string>
+	<key>CFBundleVersion</key><string>0.1.0</string>
+	<key>IOKitPersonalities</key><dict>
+		<key>SR9700</key><dict>
+			<key>CFBundleIdentifier</key><string>org.g5070.driver.SR9700Ethernet</string>
+			<key>IOClass</key><string>SR9700Ethernet</string>
+			<key>IOProviderClass</key><string>IOUSBHostDevice</string>
+			<key>IOProbeScore</key><integer>10000</integer>
+			<key>idVendor</key><integer>4070</integer>
+			<key>idProduct</key><integer>38656</integer>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key><dict>
+		<key>com.apple.iokit.IONetworkingFamily</key><string>3.2</string>
+		<key>com.apple.iokit.IOUSBHostFamily</key><string>1.1</string>
+		<key>com.apple.kpi.bsd</key><string>16.0</string>
+		<key>com.apple.kpi.iokit</key><string>16.0</string>
+		<key>com.apple.kpi.libkern</key><string>16.0</string>
+		<key>com.apple.kpi.mach</key><string>16.0</string>
+	</dict>
+	<key>OSBundleRequired</key><string>Network-Root</string>
+</dict></plist>
