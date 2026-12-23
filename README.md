@@ -5,7 +5,9 @@
 > **OpenCore:** 1.0.8 (RELEASE / DEBUG)
 > **SMBIOS:** MacBookPro11,4
 
-<img src="images/about-this-mac.png" alt="About This Mac: macOS Monterey 12.7.6, dual-core Core i3, 12 GB memory, Intel HD Graphics 4400 1536 MB" width="600">
+<img src="images/mockup-front.png" alt="Mock-up of a Lenovo G50-70 showing the macOS Monterey desktop" width="800">
+
+*Mock-up: a real screenshot from this laptop, placed on a product picture.*
 
 > **New to hackintoshing?** Read **[HOW-TO-INSTALL.md](HOW-TO-INSTALL.md)**. It explains every step in plain language.
 
@@ -53,6 +55,7 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | Graphics (HD 4400, 1536 MB) | ✅ |
 | Speakers and microphone | ✅ AppleALC, `alcid=3` |
 | Webcam | ✅ |
+| Screen brightness | ✅ |
 | Trackpad | ✅ VoodooPS2. Gestures not checked one by one |
 | SIP (System Integrity Protection) | ✅ fully enabled |
 | Built-in keyboard | ⚠️ Driver on with its standard settings. I can't test typing, because my keyboard is faulty |
@@ -60,7 +63,9 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | SR9700 USB Ethernet adapter | ✅ With the [new driver below](#sr9700-usb-ethernet-adapter), off by default |
 | Wi-Fi | ❌ No macOS driver for the Realtek card |
 | Bluetooth | ❌ Not expected to work |
-| Sleep, brightness, HDMI, headphone jack, card reader, battery | Not tested |
+| Sleep, HDMI, headphone jack, card reader, battery | Not tested |
+
+<img src="images/about-this-mac.png" alt="About This Mac: macOS Monterey 12.7.6, dual-core Core i3, 12 GB memory, Intel HD Graphics 4400 1536 MB" width="600">
 
 **If you have this laptop,** please open an [issue](../../issues) and say whether the built-in keyboard and Ethernet port work for you.
 
@@ -152,7 +157,11 @@ Use the two files in [`Keyboard-off/`](Keyboard-off) instead. They ignore every 
 - [HOW-TO-INSTALL.md](HOW-TO-INSTALL.md): step-by-step install guide
 - [BUILD-LOG.md](BUILD-LOG.md): everything that was done, tested and found
 
-## Screenshot
+## Screenshots
+
+<img src="images/mockup-angle.png" alt="Angled mock-up of a Lenovo G50-70 showing the macOS Monterey desktop" width="800">
+
+*Mock-up, made the same way as the one at the top.*
 
 ![macOS Monterey running on the Lenovo G50-70](images/desktop.webp)
 

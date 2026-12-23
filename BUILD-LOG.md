@@ -146,7 +146,7 @@ Checked the OpenCore logs from all six startups (one into the installer, two int
 - [ ] Headphone jack
 - [x] Trackpad
 - [ ] Trackpad gestures
-- [ ] Brightness control
+- [x] Brightness control
 - [ ] Sleep and wake
 - [ ] All USB ports
 - [x] Webcam
