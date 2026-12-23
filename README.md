@@ -63,7 +63,11 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | SR9700 USB Ethernet adapter | ✅ With the [new driver below](#sr9700-usb-ethernet-adapter), off by default |
 | Wi-Fi | ❌ No macOS driver for the Realtek card |
 | Bluetooth | ❌ Not expected to work |
-| Sleep, HDMI, headphone jack, card reader, battery | Not tested |
+| Headphone jack | Should work, not tested. It uses the same audio driver as the speakers |
+| HDMI | Not tested |
+| Card reader (Realtek RTS5129) | Not tested. No driver included |
+| Battery | ❌ My battery is dead, so I haven't set it up. No battery driver is included, so macOS won't show the charge |
+| Sleep | Not tested. Sleep is often unreliable on hackintoshes, so I suggest turning it off: `sudo pmset -a sleep 0` |
 
 <img src="images/about-this-mac.png" alt="About This Mac: macOS Monterey 12.7.6, dual-core Core i3, 12 GB memory, Intel HD Graphics 4400 1536 MB" width="600">
 

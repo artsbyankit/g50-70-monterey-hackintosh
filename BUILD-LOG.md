@@ -24,7 +24,7 @@ macOS Monterey 12.7.6 with OpenCore 1.0.8 on a Lenovo G50-70 (Intel Haswell). Se
 | Built-in keyboard | PS/2, types by itself | Kept silent on purpose: driver on, every key ignored |
 | Webcam | Lenovo EasyCamera, `13d3:5727` | Works |
 | Card reader | Realtek RTS5129, `0bda:0129` | Not tested |
-| Battery | Dead | Charger must stay connected |
+| Battery | Dead | Charger must stay connected. No battery driver in the EFI |
 | Screen hinge | Broken | Keep the lid still; the screen cable usually runs through the hinge area |
 
 ## BIOS settings
@@ -147,7 +147,7 @@ Checked the OpenCore logs from all six startups (one into the installer, two int
 - [x] Trackpad
 - [ ] Trackpad gestures
 - [x] Brightness control
-- [ ] Sleep and wake
+- [ ] Sleep and wake (not planned, keeping sleep off instead)
 - [ ] All USB ports
 - [x] Webcam
 - [ ] Card reader
