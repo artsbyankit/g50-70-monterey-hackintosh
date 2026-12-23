@@ -53,7 +53,7 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | :--- | :--- |
 | Install and boot | ✅ |
 | Graphics (HD 4400, 1536 MB) | ✅ |
-| Speakers and microphone | ✅ AppleALC, `alcid=3` |
+| Speakers, headphone jack and microphone | ✅ AppleALC, `alcid=3` |
 | Webcam | ✅ |
 | Screen brightness | ✅ |
 | Trackpad | ✅ VoodooPS2. Gestures not checked one by one |
@@ -63,7 +63,6 @@ Other G50-70 models with a **4th gen Intel (Haswell)** processor may work too, b
 | SR9700 USB Ethernet adapter | ✅ With the [new driver below](#sr9700-usb-ethernet-adapter), off by default |
 | Wi-Fi | ❌ No macOS driver for the Realtek card |
 | Bluetooth | ❌ Not expected to work |
-| Headphone jack | Should work, not tested. It uses the same audio driver as the speakers |
 | HDMI | Not tested |
 | Card reader (Realtek RTS5129) | Not tested. No driver included |
 | Battery | ❌ My battery is dead, so I haven't set it up. No battery driver is included, so macOS won't show the charge |

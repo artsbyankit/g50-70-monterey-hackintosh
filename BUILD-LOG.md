@@ -15,7 +15,7 @@ macOS Monterey 12.7.6 with OpenCore 1.0.8 on a Lenovo G50-70 (Intel Haswell). Se
 | Screen | 15.3 inch, 1366x768 | Works in the installer |
 | Memory | 12 GB DDR3-1600 (4 + 8) | Works, all 12 GB reported |
 | SSD | Crucial BX500 120 GB, SATA | Erased as APFS. Has a history of connection errors |
-| Audio | Conexant CX20751/2, `14f1:510f` | Speakers and microphone work with `alcid=3`. Headphone jack not tested |
+| Audio | Conexant CX20751/2, `14f1:510f` | Speakers, headphone jack and microphone work with `alcid=3` |
 | Built-in LAN | Realtek RTL8111GU, `10ec:8168` | Not tested. No link in Ubuntu either, so the port is probably faulty |
 | Wi-Fi | Realtek RTL8723BE, `10ec:b723` | No macOS driver |
 | Bluetooth | Realtek RTL8723B, `0bda:b728` | Not expected to work |
@@ -143,7 +143,7 @@ Checked the OpenCore logs from all six startups (one into the installer, two int
 - [ ] Boot files copied to the SSD, so it starts without the USB
 - [x] Graphics acceleration (1536 MB reported)
 - [x] Speakers and microphone
-- [ ] Headphone jack
+- [x] Headphone jack
 - [x] Trackpad
 - [ ] Trackpad gestures
 - [x] Brightness control
